@@ -8,43 +8,42 @@ License: CC-BY-NC-SA
 Changes:
 
 Debdeb
-        - Replaced corona and sunspot texture with stock sun textures.
-        - Replaced pw sunflare with color modified scatterer sunflare.
-        - Replaced the v2.0.0 protoplanetary disk with a reconfigured version of the v1.2.0 disk (also known as the Cheeto rings).
+- Replaced corona and sunspot texture with stock sun textures.
+- Replaced pw sunflare with color modified scatterer sunflare.
+- Replaced the v2.0.0 protoplanetary disk with a reconfigured version of the v1.2.0 disk (also known as the Cheeto rings).
 
 [Replaced Charr with Rask & Rusk]
 
 [Removed Ovin]
 
 Lapat
-        - Moved to replace Ovin.
-        - Stole Ovin's rings.
+- Moved to replace Ovin.
+- Stole Ovin's rings.
 
 Gurdamma
-        - [No changes]
+- [No changes]
 
 Puf
-        - Moved to Debdeb and replaces Lapat's previous orbit.
+- Moved to Debdeb and replaces Lapat's previous orbit.
 
 Umod (& Axod)
-        - Moved its orbit down to fill the smaller gap in the disk.
+- Moved its orbit down to fill the smaller gap in the disk.
 
 Glumo
-        - Moved back to Debdeb to replace where Umod previously was.
+- Moved back to Debdeb to replace where Umod previously was.
 
 Merbel
-         - Orbit has been tilted by 10 degrees.
+- Orbit has been tilted by 10 degrees.
 
 Dorau
-        - [No change]
+- [No change]
 
 Bis
-        - [No change]
+- [No change]
 
 All of the planets
-
-        - Eccentricities and inclinations have been slightly varied to appear more realistic.
-	      - SemiMajorAxises (orbital hights) have been changed to fit the... I would say new, but old disk.
+- Eccentricities and inclinations have been slightly varied to appear more realistic.
+- SemiMajorAxises (orbital hights) have been changed to fit the... I would say new, but old disk.
 
 [Tuun went to get space milk]
 
