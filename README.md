@@ -1,6 +1,8 @@
 This reconfiguration of Promised Worlds (v2.0.5) focuses on making the Debdeb system absolute cinema using assets from the Debdeb system, the Tuun system, and some other mods.
 [ALL ASSETS USED IN THIS RECONFIGURATION ARE NOT ORIGINAL. SOME ARE MODIFIED.]
 
+License: CC-BY-NC-SA
+
 --- Changelog ---
 
 Changes:
